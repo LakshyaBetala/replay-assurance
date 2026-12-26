@@ -5,7 +5,9 @@
 ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-**Execution success ≠ canonical correctness.** A parser can run cleanly for months and quietly produce the wrong numbers.
+[Architecture](ARCHITECTURE.md) · [Examples](examples/) · [Tests](tests/)
+
+ A parser can run cleanly for months and quietly produce the wrong numbers.
 
 Replay Assurance catches the failure where an upstream provider changes its payload shape, your parser keeps running without an error, and a usage or cost number silently drops to zero on every dashboard downstream. Usually a customer notices before the engineers do.
 
